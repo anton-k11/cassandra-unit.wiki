@@ -4,7 +4,11 @@ There is two main features :
 * The first is to start an embedded Cassandra Server in your JVM.
 * The second is to load Data into a Cassandra Server (embedded or not).
 
-You cans use both features separately or together.
+You can use both features separately or together.
+
+This section explains how to use API.
+
+The dataSet creation is explained in this section : [How to create a DataSet?](wiki/How-to-create-a-dataset)
 
 ## Native Approach
 One simple way is to use native Api : 
@@ -22,7 +26,7 @@ To load data into a started Cassandra server (embedded or not) :
     dataLoader.load(new ClassPathXmlDataSet("simpleDataSet.xml"));
 
 ## using AbstractCassandraUnit4TestCase
-CassandraUnit provide an Abstract JUnit Test Case to extend to simplify the use of Cassandra for extends test classes.
+CassandraUnit provides an Abstract JUnit Test Case to extend to simplify the use of Cassandra for extends test classes.
 
 You have to :
 
