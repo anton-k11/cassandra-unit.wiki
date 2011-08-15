@@ -50,3 +50,53 @@ Here is a skeleton of a DataSet :
 		</columnFamilies>
 	</keyspace>
 
+In this skeleton you can see all the thing you can specify in a Xml DataSet.
+A lot of elements are optionals and work with default value.
+Here is a description of theses elements :
+### Keyspace level :
+
+* name : the name of the keyspace to create
+* strategy (optional) : the strategy of the keyspace to choose between 
+    * "org.apache.cassandra.locator.LocalStrategy" (as default)
+    * "org.apache.cassandra.locator.NetworkTopologyStrategy"
+    * "org.apache.cassandra.locator.SimpleStrategy"
+* replicationFactor (optional) : the replication factor of the data in the keyspace. "1" as default.
+
+### Column Family level :
+
+* name : the name of the Column Family
+* type (optional) : the type of the Column Family to choose between :
+    * "STANDARD" (as default)
+    * "SUPER"
+* keyType (optional) : The Data Type of the key to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* comparatorType (optional) : The Data Type of the Column name to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* subComparatorType (optional) : Not taken into account if your Column Family type is "STANDARD". The Data Type of the Sub Column name to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* defaultColumnValueType (optional) : The Data Type of the Column value to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
