@@ -103,7 +103,7 @@ Here is a description of theses elements :
     * "UUIDType"
 * row (optional) : a list of row
 
-### Row level
+### row level
 * key : the key value of the row
 * column (optional) : a list of column
 * superColumn (optional) : a list of superColumn. Not taken into account if your Column Family type is "STANDARD".
@@ -115,5 +115,21 @@ Here is a description of theses elements :
 ### column level
 * name : the name of the column
 * value (optional): the value of the column
+
+## Function for value
+It is possible to define a default value type for all column's value with defaultValueType element but it is possible to override this datatype using a function data type into the value element like that :
+
+    <value>long(1)</value>    
+
+It allows to store different data value with different type into the same colum family.
+
+Here is the list of available function :
+* "bytes()"
+* "integer()"
+* "lexicaluuid()"
+* "long()"
+* "utf8()"
+* "timeuuid()"
+* uuid()"
 
 
