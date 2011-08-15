@@ -13,7 +13,7 @@ So you can just edit your pom.xml and add this test dependency:
 * You can get jar at this url :
 [Maven repository download](http://search.maven.org/#search%7Cga%7C1%7Ccassandra-unit)
 
-* You can buil it :
+* You can build it :
 To build it you need to have an installation of maven version >=2.x
 You have to :
     * Clone the git repository from a tag to get a special version or from master if your want to get on top of it.
