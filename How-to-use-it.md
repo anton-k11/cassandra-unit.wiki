@@ -29,6 +29,8 @@ You have to :
 * create a test class AbstractCassandraUnit4TestCase
 * implement method `getDataSet` which has to return an instance of a DataSet.
 
+In your test case, by inheritance, you hava access to `getKeyspace()`. This method gives you a Hector Keyspace on your Cassandra server.
+
 You can see an example here : 
 
     package org.cassandraunit;
