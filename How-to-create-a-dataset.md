@@ -53,7 +53,7 @@ Here is a skeleton of a DataSet :
 In this skeleton you can see all the thing you can specify in a Xml DataSet.
 A lot of elements are optionals and work with default value.
 Here is a description of theses elements :
-### Keyspace level :
+### keyspace level :
 
 * name : the name of the keyspace to create
 * strategy (optional) : the strategy of the keyspace to choose between 
@@ -61,8 +61,9 @@ Here is a description of theses elements :
     * "org.apache.cassandra.locator.NetworkTopologyStrategy"
     * "org.apache.cassandra.locator.SimpleStrategy"
 * replicationFactor (optional) : the replication factor of the data in the keyspace. "1" as default.
+* columnFamily : a list of column family.
 
-### Column Family level :
+### columnFamily level :
 
 * name : the name of the Column Family
 * type (optional) : the type of the Column Family to choose between :
@@ -100,3 +101,19 @@ Here is a description of theses elements :
     * "TimeUUIDType"
     * "UTF8Type"
     * "UUIDType"
+* row (optional) : a list of row
+
+### Row level
+* key : the key value of the row
+* column (optional) : a list of column
+* superColumn (optional) : a list of superColumn. Not taken into account if your Column Family type is "STANDARD".
+
+### superColumn level
+* name : the name of the super column
+* column (optional) : a list of column
+
+### column level
+* name : the name of the column
+* value (optional): the value of the column
+
+
