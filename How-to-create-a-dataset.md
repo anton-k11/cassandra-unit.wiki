@@ -123,7 +123,8 @@ It is possible to define a default value type for all column's value with defaul
 
 It allows to store different data value with different type into the same colum family.
 
-Here is the list of available function :
+Here is the list of available functions :
+
 * "bytes()"
 * "integer()"
 * "lexicaluuid()"
