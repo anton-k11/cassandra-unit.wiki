@@ -1,3 +1,5 @@
+_Since the version 0.8.0.2_
+
 Here is a skeleton of a JSon DataSet :
 
 	{
