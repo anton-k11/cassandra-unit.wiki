@@ -1,0 +1,124 @@
+Here you can find the Xml Schema Definition for the Xml DataSet : [dataSet.xsd](https://raw.github.com/jsevellec/cassandra-unit/cassandra-unit-0.8.0.2.1/src/main/xsd/dataset.xsd)
+This XSD can help you to create a valid Xml DataSet. CassandraUnit validate your DataSet with this XSD before getting data into it.
+
+Here is a skeleton of a DataSet :
+
+	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+	<keyspace xmlns="http://xml.dataset.cassandraunit.org">
+		<name></name>
+		<strategy></strategy>
+		<replicationFactor></replicationFactor>
+		<columnFamilies>
+			<columnFamily>
+				<name></name>
+				<type></type>
+				<keyType></keyType>
+				<comparatorType></comparatorType>
+				<defaultColumnValueType></defaultColumnValueType>
+				<row>
+					<key></key>
+					<column>
+						<name></name>
+						<value></value>
+					</column>
+					...
+					// or
+					...
+					<superColumn>
+						<name></name>
+						<column>
+							<name></name>
+							<value></value>
+						</column>
+						...
+					</superColumn>
+					...
+				</row>
+				...
+			</columnFamily>
+			...
+		</columnFamilies>
+	</keyspace>
+
+In this skeleton you can see all the thing you can specify in a Xml DataSet.
+A lot of elements are optionals and work with default value.
+Here is a description of theses elements :
+### keyspace level :
+
+* name : the name of the keyspace to create
+* strategy (optional) : the strategy of the keyspace to choose between 
+    * "org.apache.cassandra.locator.LocalStrategy" (as default)
+    * "org.apache.cassandra.locator.NetworkTopologyStrategy"
+    * "org.apache.cassandra.locator.SimpleStrategy"
+* replicationFactor (optional) : the replication factor of the data in the keyspace. "1" as default.
+* columnFamily : a list of column family.
+
+### columnFamily level :
+
+* name : the name of the Column Family
+* type (optional) : the type of the Column Family to choose between :
+    * "STANDARD" (as default)
+    * "SUPER"
+* keyType (optional) : The Data Type of the key to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* comparatorType (optional) : The Data Type of the Column name to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* subComparatorType (optional) : Not taken into account if your Column Family type is "STANDARD". The Data Type of the Sub Column name to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* defaultColumnValueType (optional) : The Data Type of the Column value to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* row (optional) : a list of row
+
+### row level
+* key : the key value of the row
+* column (optional) : a list of column
+* superColumn (optional) : a list of superColumn. Not taken into account if your Column Family type is "STANDARD".
+
+### superColumn level
+* name : the name of the super column
+* column (optional) : a list of column
+
+### column level
+* name : the name of the column
+* value (optional): the value of the column
+
+## Function for value
+It is possible to define a default value type for all column's value with defaultValueType element but it is possible to override this datatype using a function data type into the value element like that :
+
+    <value>long(1)</value>    
+
+It allows to store different data value with different type into the same colum family.
+
+Here is the list of available functions :
+
+* "bytes()"
+* "integer()"
+* "lexicaluuid()"
+* "long()"
+* "utf8()"
+* "timeuuid()"
+* uuid()"
