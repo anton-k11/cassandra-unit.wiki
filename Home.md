@@ -9,4 +9,4 @@ It contains some documentation to help you using this tool :
   * [How to create a Xml DataSet?](wiki/How-to-create-a-xml-dataset)
   * [How to create a Json DataSet?](wiki/How-to-create-a-json-dataset)
   * [How to create a Yaml DataSet?](wiki/How-to-create-a-yaml-dataset)
-
+* [Want to see the changelog?](wiki/changelog)
