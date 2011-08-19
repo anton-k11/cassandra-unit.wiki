@@ -13,4 +13,4 @@
 - TimeUUIDType
 - UTF8Type
 - UUIDType
-- function defining type (column) value
+- function defining type for (column) value
