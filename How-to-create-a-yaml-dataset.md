@@ -81,6 +81,7 @@ Here is a description of theses elements :
     * "TimeUUIDType"
     * "UTF8Type"
     * "UUIDType"
+    * "CounterColumnType" (to define the column family as a counter column family)
 * row (optional) : a list of row
 
 ### row level
