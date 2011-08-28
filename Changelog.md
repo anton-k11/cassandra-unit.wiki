@@ -1,3 +1,6 @@
+##0.8.0.2.4
+- Counter Column Family (standard and super)
+
 ##0.8.0.2.3
 - Yaml dataSet
 
