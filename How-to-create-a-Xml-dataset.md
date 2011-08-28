@@ -91,7 +91,7 @@ Here is a description of theses elements :
     * "TimeUUIDType"
     * "UTF8Type"
     * "UUIDType"
-    * "CounterColumnType" (to define the column family as a counter column family)
+    * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
 * row (optional) : a list of row
 
 ### row level
