@@ -1,3 +1,9 @@
+##1.0.1.1
+- upgrade dependencies of hector to 1.0-1 and cassandra to 1.0.0
+
+##0.8.0.3.1
+- upgrade dependencies of hector to 0.8.0-3 and cassandra to 0.8.7
+
 ##0.8.0.2.4
 - Counter Column Family (standard and super)
 
