@@ -125,8 +125,7 @@ Here is a description of theses elements :
 
 ### column level
 * name : the name of the column
-* value (optional) : the value of the column
-
+* value (optional): the value of the column
 
 ## Function for value
 It is possible to define a default value type for all column's value with defaultValueType element but it is possible to override this datatype using a function data type into the value element like that :
