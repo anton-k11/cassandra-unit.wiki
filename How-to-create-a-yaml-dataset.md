@@ -85,8 +85,8 @@ Here is a description of theses elements :
     * "UTF8Type"
     * "UUIDType"
     * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
-* columnMetadata : a list of column Metadata
-* row (optional) : a list of row _Since the version 1.0.1.2_
+* columnMetadata : a list of column Metadata _Since the version 1.0.1.2_
+* row (optional) : a list of row 
 
 ### colummMetadata level (_Since the version 1.0.1.2_)
 * name : the name of the column
