@@ -15,6 +15,12 @@ Here is a skeleton of a DataSet :
 				<keyType></keyType>
 				<comparatorType></comparatorType>
 				<defaultColumnValueType></defaultColumnValueType>
+				<columnMetada>
+					<name></name>
+					<validationClass></validationClass>
+					<indexType></indexType>
+				</columnMetada>
+				...
 				<row>
 					<key></key>
 					<column>
@@ -92,7 +98,21 @@ Here is a description of theses elements :
     * "UTF8Type"
     * "UUIDType"
     * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
+* columnMetadata (optional) : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
+
+### colummMetadata level
+* name : the name of the column
+* validationClass : the validationClass of the column value to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* indexType (optional) : define if the column is indexed. Possible value are :
+    * "KEYS"
 
 ### row level
 * key : the key value of the row
@@ -105,7 +125,8 @@ Here is a description of theses elements :
 
 ### column level
 * name : the name of the column
-* value (optional): the value of the column
+* value (optional) : the value of the column
+
 
 ## Function for value
 It is possible to define a default value type for all column's value with defaultValueType element but it is possible to override this datatype using a function data type into the value element like that :
