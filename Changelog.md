@@ -1,3 +1,7 @@
+##1.0.1.2
+- support of secondary index
+- support @rule to create test without enforcing a class extension
+
 ##1.0.1.1
 - upgrade dependencies of hector to 1.0-1 and cassandra to 1.0.0
 
