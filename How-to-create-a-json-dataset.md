@@ -105,7 +105,7 @@ Here is a description of theses elements :
 * columnMetadata : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
 
-### colummMetadata level
+### colummMetadata level (_Since the version 1.0.1.2_)
 * name : the name of the column
 * validationClass : the validationClass of the column value to choose between :
     * "BytesType" (as default)
