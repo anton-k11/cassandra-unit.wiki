@@ -13,6 +13,13 @@ Here is a skeleton of a JSon DataSet :
 	        "comparatorType" : "",
 	        "subComparatorType" : "",
 	        "defaultColumnValueType" : "",
+	        "columnsMetadata" : [{
+	            "name" : "",
+	            "validationClass : "",
+	            "indexType"
+	        },
+	        ...
+	        ]
 	        "rows" : [{
 	            "key" : "",
 	            "columns" : [{
@@ -95,7 +102,21 @@ Here is a description of theses elements :
     * "UTF8Type"
     * "UUIDType"
     * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
+* columnMetadata : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
+
+### colummMetadata level
+* name : the name of the column
+* validationClass : the validationClass of the column value to choose between :
+    * "BytesType" (as default)
+    * "IntegerType"
+    * "LexicalUUIDType"
+    * "LongType"
+    * "TimeUUIDType"
+    * "UTF8Type"
+    * "UUIDType"
+* indexType (optional) : define if the column is indexed. Possible value are :
+    * "KEYS"
 
 ### row level
 * key : the key value of the row
