@@ -1,3 +1,6 @@
+##1.0.1.3
+- Hex String are decoded when BytesType is set (or by default).
+
 ##1.0.1.2
 - support of secondary index
 - support @rule to create test without enforcing a class extension
