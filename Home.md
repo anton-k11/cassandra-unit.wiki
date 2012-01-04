@@ -11,3 +11,5 @@ It contains some documentation to help you using this tool :
   * [How to create a Yaml DataSet?](wiki/How-to-create-a-yaml-dataset)
 * [Want to see the changelog?](wiki/changelog)
 * [What is missing for now](wiki/what-is-missing-for-now)
+
+![cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)
