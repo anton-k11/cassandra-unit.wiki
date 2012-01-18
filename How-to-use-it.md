@@ -62,6 +62,33 @@ You can see an example here :
 
     }
 
+## using Junit4 @Rule
+It's possible to use CassandraUnit without enforcing the use of AbstractCassandraUnit4TestCase by using @Rule
+You have to declare a CassandraUnit attribute in your test with the @Rule annotation
 
+You can see an example here :
 
+    package org.cassandraunit;
+
+    import static org.hamcrest.Matchers.is;
+    import static org.hamcrest.Matchers.notNullValue;
+    import static org.junit.Assert.assertThat;
+
+    import org.cassandraunit.CassandraUnit;
+    import org.cassandraunit.dataset.xml.ClassPathXmlDataSet;
+    import org.junit.Test;
+
+    public class AutomaticallyStartAndLoadExtendedDataSetTest {
+	    @Rule
+	    CassandraUnit cassandraUnit = new CassandraUnit(new ClassPathXmlDataSet("extendedDataSet.xml"));
+
+	    @Test
+	    public void shouldHaveLoadAnExtendDataSet() throws Exception {
+            //here, a Cassandra server is started and your data from extendedDataSet.xml has been loaded
+            // you can query or do what you want
+		    assertThat(cassandraUnit.keyspace, notNullValue());
+		    assertThat(cassandraUnit.keyspace.getKeyspaceName(), is("otherKeyspaceName"));
+	    }
+
+    }
 
