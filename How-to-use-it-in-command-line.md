@@ -50,4 +50,4 @@ A simple example :
 
 A more complex example : 
     
-    cu-loader -f datasetDefaultValue.xml -h localhost -p 9160 -o -r 3 -s org.apache.cassandra.locator.NetworkTopologyStrategy
+    cu-loader -f datasetDefaultValue.xml -h 10.10.10.01 -p 9160 -o -r 3 -s org.apache.cassandra.locator.NetworkTopologyStrategy
