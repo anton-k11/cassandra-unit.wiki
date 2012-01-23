@@ -26,7 +26,6 @@
 - Json dataSet [more...](How-to-create-a-json-dataset)
 
 ##0.8.0.2.1
-  * [How to create a Xml DataSet?](How-to-create-a-xml-dataset)
 - Xml dataSet [more...](How-to-create-a-xml-dataset)
 - BytesType
 - IntegerType
