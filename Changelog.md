@@ -1,5 +1,5 @@
 ##1.0.1.4
-- command line to load data (cu-loader)
+- command line to load data (cu-loader) [more informations...](wiki/How-to-use-it-in-command-line)
 - set the default validator on column family when creating schema (issue #7)
 - set the name of column metadata into indexName if indexType is not set (issue #6)
 
@@ -7,8 +7,8 @@
 - Hex String are decoded when BytesType is set (or by default) (issue #5)
 
 ##1.0.1.2
-- support of secondary index (issue #3)
-- support @rule to create test without enforcing a class extension issue (issue #4)
+- support of secondary index (issue #3) [more..](wiki/How-to-create-a-xml-dataset)
+- support @rule to create test without enforcing a class extension issue (issue #4) [more](wiki/How-to-use-it-in-your-code)
 
 ##1.0.1.1
 - upgrade dependencies of hector to 1.0-1 and cassandra to 1.0.0
