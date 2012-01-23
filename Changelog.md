@@ -1,3 +1,8 @@
+##1.0.1.4
+- command line to load data (cu-loader)
+- set the default validator on column family when creating schema (issue #7)
+- set the name of column metadata into indexName if indexType is not set (issue #6)
+
 ##1.0.1.3
 - Hex String are decoded when BytesType is set (or by default) (issue #5)
 
