@@ -18,7 +18,7 @@ If the usage is printed, everything is ok :
 
     Missing required options: f, h, p
     usage: CassandraUnitLoader is a tool to load CassandraUnit data Set into cassandra cluster
-     -f,--file                      dataset to load
+     -f,--file <arg>                dataset to load
      -h,--host <arg>                target host (required)
      -o,--onlySchema                only load schema (optional)
      -p,--port <arg>                target port (required)
