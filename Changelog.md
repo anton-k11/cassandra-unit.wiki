@@ -20,13 +20,13 @@
 - Counter Column Family (standard and super) (issue #1)
 
 ##0.8.0.2.3
-- Yaml dataSet
+- Yaml dataSet [more...](wiki/How-to-create-a-yaml-dataset)
 
 ##0.8.0.2.2
-- Json dataSet
+- Json dataSet [more...](wiki/How-to-create-a-json-dataset)
 
 ##0.8.0.2.1
-- Xml dataSet
+- Xml dataSet [more...](wiki/How-to-create-a-xml-dataset)
 - BytesType
 - IntegerType
 - LexicalUUIDType
