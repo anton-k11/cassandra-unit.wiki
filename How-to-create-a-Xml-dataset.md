@@ -98,7 +98,9 @@ Here is a description of theses elements :
     * "UTF8Type"
     * "UUIDType"
     * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
-If you want to set different Type into column value, ou can use "Function for value" which is explained below.
+
+(If you want to set different Type into column value, ou can use "Function for value" which is explained below.)
+
 * columnMetadata (optional) : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
 
