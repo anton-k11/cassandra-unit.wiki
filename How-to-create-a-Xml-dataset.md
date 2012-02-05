@@ -89,7 +89,7 @@ Here is a description of theses elements :
     * "TimeUUIDType"
     * "UTF8Type"
     * "UUIDType"
-* defaultColumnValueType (optional) : The Data Type of the Column value to choose between :
+* defaultColumnValueType (optional) : The Data Type of all Column value to choose between :
     * "BytesType" (as default)
     * "IntegerType"
     * "LexicalUUIDType"
@@ -98,6 +98,7 @@ Here is a description of theses elements :
     * "UTF8Type"
     * "UUIDType"
     * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
+
 * columnMetadata (optional) : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
 
