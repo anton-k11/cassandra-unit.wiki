@@ -84,7 +84,10 @@ Here is a description of theses elements :
     * "TimeUUIDType"
     * "UTF8Type"
     * "UUIDType"
-    * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
+    * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_``
+
+(If you want to set different type into column value, ou can use "Function for value" which is explained below.)
+
 * columnMetadata : a list of column Metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row 
 
