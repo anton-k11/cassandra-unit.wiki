@@ -1,3 +1,10 @@
+##1.0.3.1
+- update dependency of hector to the 1.0-3
+- update dependency of cassandra-all to 1.0.6
+- Composite Type on key and column name!
+- adding the capacity to start
+
+
 ##1.0.1.4
 - command line to load data (cu-loader) [more...](How-to-use-it-in-command-line)
 - set the default validator on column family when creating schema (issue #7)
