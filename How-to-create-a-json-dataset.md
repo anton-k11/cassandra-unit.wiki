@@ -132,11 +132,13 @@ Here is a description of theses elements :
 * value (optional): the value of the column
 
 ## Function for value
-It is possible to define a default value type for all column's value with defaultValueType element but it is possible to override this datatype using a function data type into the value element like that :
+It is possible to store different column value with different type into the same colum family.
+- don't set defaultValueType in the columnFamily
+- associate for each column value element a function to set the type of the data like that :
 
-    "value" : "long(1)"    
+    <value>long(1)</value>    
 
-It allows to store different data value with different type into the same colum family.
+It allows to store different data value with different type into the same colum family. If you don't specify a function into a column value, the default type BytesType will be used to store the value.
 
 Here is the list of available functions :
 
