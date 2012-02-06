@@ -122,7 +122,7 @@ It is possible to store different column value with different type into the same
 - don't set defaultValueType in the columnFamily
 - associate for each column value element a function to set the type of the data like that :
 
-    <value>long(1)</value>    
+    {name: columnName1, value: long(1)}
 
 It allows to store different data value with different type into the same colum family. If you don't specify a function into a column value, the default type BytesType will be used to store the value.
 
