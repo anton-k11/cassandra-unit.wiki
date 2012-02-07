@@ -6,7 +6,7 @@ It contains some documentation to help you using this tool :
 * [How to integrate it in your project?](wiki/How-to-integrate-it-in-your-project)
 * [How to use it in your (test) code?](wiki/How-to-use-it-in-your-code)
 * [How to use it in command line?](wiki/How-to-use-it-in-command-line)
-* [How to create a DataSet?](wiki/How-to-create-a-dataset)
+* [What are available format to create a DataSet?](wiki/How-to-create-a-dataset)
   * [How to create a Xml DataSet?](wiki/How-to-create-a-xml-dataset)
   * [How to create a Json DataSet?](wiki/How-to-create-a-json-dataset)
   * [How to create a Yaml DataSet?](wiki/How-to-create-a-yaml-dataset)
