@@ -1,6 +1,6 @@
 you can see skeleton of dataset here :
 
-  * [Xml dataSet skeleton](wiki/How-to-create-a-xml-dataset)
+  * [Xml dataSet skeleton][wiki/How-to-create-a-xml-dataset]
   * [JSON dataSet skeleton](wiki/How-to-create-a-json-dataset)
   * [Yaml dataSet skeleton](wiki/How-to-create-a-yaml-dataset)
 
