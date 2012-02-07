@@ -8,22 +8,45 @@ You can use both features separately or together.
 
 This section explains how to use API. The dataSet creation is explained in this section : [How to create a DataSet?](wiki/How-to-create-a-dataset)
 
-## Native Approach
+##1. Native Approach
 One simple way is to use native Api : 
 
-To start an Embedded cassandra Server you have to : 
+### Manage an embedded Cassandra server
+* To start an embedded Cassandra Server you just have to : 
     
     EmbeddedCassandraServerHelper.startEmbeddedCassandra();
 
 If this method has been already called, nothing will happen, Cassandra still be started.
 The embedded Cassandra server, for now, is started on 'localhost:9171'.
 
+It's also possible to start the embedded Cassandra server with your own cassandra yam configuration file (to set another port for example), you can use give your cassandra file. This file has to be in your classpath (_since the 1.0.3.1_) :
+    
+    EmbeddedCassandraServerHelper.startEmbeddedCassandra(string yourCassandraYamlFile);
+
+When you start an embedded cassandra server, it create a new empty instance.
+
+* Clean an embedded Cassandra Server :
+
+To clean an embedded Cassandra Server which is already started you just have to (cleaning consist in dropping all existing keyspace except "system") :
+    
+    EmbeddedCassandraServerHelper.cleanEmbeddedCassandra();
+
+* Stop an embedded Cassandra Server : (_since the 1.0.3.1_)
+
+You just have to (_since the 1.0.3.1_) :
+    
+    EmbeddedCassandraServerHelper.stopEmbeddedCassandra();
+
+use cleanEmbeddedCassandra is faster than stopping and starting a new instance but both possibilites works.
+
+### Load data from a data set
+
 To load data into a started Cassandra server (embedded or not) :
 
     DataLoader dataLoader = new DataLoader("TestCluster", "localhost:9171");
     dataLoader.load(new ClassPathXmlDataSet("simpleDataSet.xml"));
 
-## using AbstractCassandraUnit4TestCase
+##2. Using AbstractCassandraUnit4TestCase
 CassandraUnit provides an Abstract JUnit Test Case to extend to simplify the use of Cassandra for extends test classes.
 
 You have to :
@@ -62,7 +85,7 @@ You can see an example here :
 
     }
 
-## using Junit4 @Rule
+##3. Using Junit4 @Rule
 It's possible to use CassandraUnit without enforcing the use of AbstractCassandraUnit4TestCase by using @Rule
 You have to declare a CassandraUnit attribute in your test with the @Rule annotation
 
