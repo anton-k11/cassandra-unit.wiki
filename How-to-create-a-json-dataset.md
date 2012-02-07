@@ -1,5 +1,8 @@
 _Since the version 0.8.0.2_
 
+A description of all atributes you can set is available here :
+[What can you set into a dataSet?] (What-can-you-set-into-a-dataSet)
+
 Here is a skeleton of a JSon DataSet :
 
 	{
