@@ -1,4 +1,4 @@
-##1.0.3.1 (not yet published)
+##1.0.3.1
 - adding CompositeType capacity on key and column name!
 - adding EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yamlFile) (issue #8)
 - update dependency of hector to the 1.0-3
