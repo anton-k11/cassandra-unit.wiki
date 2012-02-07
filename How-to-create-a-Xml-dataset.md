@@ -1,7 +1,7 @@
 Here you can find the Xml Schema Definition for the Xml DataSet : [dataSet.xsd](https://raw.github.com/jsevellec/cassandra-unit/cassandra-unit-0.8.0.2.1/src/main/xsd/dataset.xsd)
 This XSD can help you to create a valid Xml DataSet. CassandraUnit validate your DataSet with this XSD before getting data into it.
 
-A description of all atributes you can set is available here :
+A description of all elements you can set is available here :
 [What can you set into a dataSet?] (What-can-you-set-into-a-dataSet)
 
 Here is a skeleton of a DataSet :
