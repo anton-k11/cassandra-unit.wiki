@@ -1,6 +1,6 @@
 ##1.0.3.1
-- adding CompositeType capacity on key and column name!
-- adding EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yamlFile) (issue #8)
+- adding CompositeType capacity on key and column name! [more...](How-to-use-composite-type)
+- adding EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yamlFile) (issue #8) [more...](How-to-use-it-in-your-code)
 - update dependency of hector to the 1.0-3
 - update dependency of cassandra-all to 1.0.6
 
