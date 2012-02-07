@@ -85,26 +85,8 @@ Here is a description of theses elements :
 
 ##6. column level
 * name : the name of the column
-* value (optional): the value of the column,
+* value (optional): the value of the column. 
 
-If you want to set colum value with different types, with different types, into the same columnFamily, you have to read : [How to set column values with different types ](How-to-set-colum-values-with-different-types)
+If the "defaultColumnValueType" element is set at the column Family level, the value has to be a valid regarding to the type. If not set, the value has to be a valid hexByte because the default type is "BytesType".
 
-
-## Function for value
-It is possible to store different column value with different type into the same colum family.
-- don't set defaultValueType in the columnFamily
-- associate for each column value element a function to set the type of the data like that :
-
-    <value>long(1)</value>    
-
-It allows to store different data value with different type into the same colum family. If you don't specify a function into a column value, the default type BytesType will be used to store the value.
-
-Here is the list of available functions :
-
-* "bytes()"
-* "integer()"
-* "lexicaluuid()"
-* "long()"
-* "utf8()"
-* "timeuuid()"
-* uuid()"
+If you want to set colum values with different types into the same column family, you have to read : [How to set column values with different types ](How-to-set-colum-values-with-different-types)
