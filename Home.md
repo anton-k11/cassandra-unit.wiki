@@ -10,6 +10,7 @@ It contains some documentation to help you using this tool :
   * [How to create a Xml DataSet?](wiki/How-to-create-a-xml-dataset)
   * [How to create a Json DataSet?](wiki/How-to-create-a-json-dataset)
   * [How to create a Yaml DataSet?](wiki/How-to-create-a-yaml-dataset)
+* [What can you set in dataSet?](wiki/What-can-you-set)
 * [Want to see the changelog?](wiki/changelog)
 * [What is missing for now](wiki/what-is-missing-for-now)
 
