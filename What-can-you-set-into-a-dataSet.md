@@ -88,3 +88,23 @@ Here is a description of theses elements :
 * value (optional): the value of the column,
 
 If you want to set colum value with different types, with different types, into the same columnFamily, you have to read : [How to set column values with different types ](wiki/How-to-set-colum-values-with-different-types)
+
+
+## Function for value
+It is possible to store different column value with different type into the same colum family.
+- don't set defaultValueType in the columnFamily
+- associate for each column value element a function to set the type of the data like that :
+
+    <value>long(1)</value>    
+
+It allows to store different data value with different type into the same colum family. If you don't specify a function into a column value, the default type BytesType will be used to store the value.
+
+Here is the list of available functions :
+
+* "bytes()"
+* "integer()"
+* "lexicaluuid()"
+* "long()"
+* "utf8()"
+* "timeuuid()"
+* uuid()"
