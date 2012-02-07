@@ -1,6 +1,6 @@
 It is possible to store different column value with different type into the same colum family. You can do this by using function inside your dataSet :
 
-* don't set defaultValueType in the columnFamily
+* don't set defaultValueType in the columnFamily level
 * associate for each column value element a function to set the type of the data like that (depending on your dataSet format :
 
     * Xml  : `<value>long(1)</value>`    
