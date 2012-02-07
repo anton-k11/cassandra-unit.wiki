@@ -85,4 +85,6 @@ Here is a description of theses elements :
 
 ##6. column level
 * name : the name of the column
-* value (optional): the value of the column
+* value (optional): the value of the column,
+
+If you want to set colum value with different types, with different types, into the same columnFamily, you have to read : [How to set column values with different types ](wiki/How-to-set-colum-values-with-different-types)
