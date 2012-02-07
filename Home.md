@@ -15,7 +15,6 @@ It contains some documentation to help you using this tool :
   * [Cool advanced features](wiki/advanced-feature)
      * [How to set column values with different types ](wiki/How-to-set-colum-values-with-different-types)
      * [How to use compositeType ](wiki/How-to-use-composite-type)
-* [What can you set in dataSet?](wiki/What-can-you-set)
 * [Want to see the changelog?](wiki/changelog)
 * [What is missing for now](wiki/what-is-missing-for-now)
 
