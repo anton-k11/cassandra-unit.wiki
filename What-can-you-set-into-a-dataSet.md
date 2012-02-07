@@ -1,8 +1,8 @@
 you can see skeleton of dataset here :
 
-  * [Xml dataSet skeleton][wiki/How-to-create-a-xml-dataset]
-  * [JSON dataSet skeleton](wiki/How-to-create-a-json-dataset)
-  * [Yaml dataSet skeleton](wiki/How-to-create-a-yaml-dataset)
+  * [Xml dataSet skeleton](How-to-create-a-xml-dataset)
+  * [JSON dataSet skeleton](How-to-create-a-json-dataset)
+  * [Yaml dataSet skeleton](How-to-create-a-yaml-dataset)
 
 A lot of elements are optionals and work with default value.
 Here is a description of theses elements :
@@ -87,7 +87,7 @@ Here is a description of theses elements :
 * name : the name of the column
 * value (optional): the value of the column,
 
-If you want to set colum value with different types, with different types, into the same columnFamily, you have to read : [How to set column values with different types ](wiki/How-to-set-colum-values-with-different-types)
+If you want to set colum value with different types, with different types, into the same columnFamily, you have to read : [How to set column values with different types ](How-to-set-colum-values-with-different-types)
 
 
 ## Function for value
