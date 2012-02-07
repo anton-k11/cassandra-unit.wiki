@@ -1,11 +1,12 @@
 you can see skeleton of dataset here :
+
   * [Xml dataSet skeleton](wiki/How-to-create-a-xml-dataset)
   * [JSON dataSet skeleton](wiki/How-to-create-a-json-dataset)
   * [Yaml dataSet skeleton](wiki/How-to-create-a-yaml-dataset)
 
 A lot of elements are optionals and work with default value.
 Here is a description of theses elements :
-### keyspace level :
+##1. keyspace level :
 
 * name : the name of the keyspace to create
 * strategy (optional) : the strategy of the keyspace to choose between 
@@ -15,7 +16,7 @@ Here is a description of theses elements :
 * replicationFactor (optional) : the replication factor of the data in the keyspace. "1" as default.
 * columnFamily : a list of column family.
 
-### columnFamily level :
+##2. columnFamily level :
 
 * name : the name of the Column Family
 * type (optional) : the type of the Column Family to choose between :
@@ -60,7 +61,7 @@ Here is a description of theses elements :
 * columnMetadata (optional) : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
 
-### colummMetadata level
+##3. colummMetadata level
 * name : the name of the column
 * validationClass : the validationClass of the column value to choose between :
     * "BytesType" (as default)
@@ -73,34 +74,15 @@ Here is a description of theses elements :
 * indexType (optional) : define if the column is indexed. Possible value are :
     * "KEYS"
 
-### row level
+##4. row level
 * key : the key value of the row
 * column (optional) : a list of column
 * superColumn (optional) : a list of superColumn. Not taken into account if your Column Family type is "STANDARD".
 
-### superColumn level
+##5. superColumn level
 * name : the name of the super column
 * column (optional) : a list of column
 
-### column level
+##6. column level
 * name : the name of the column
 * value (optional): the value of the column
-
-## Function for value
-It is possible to store different column value with different type into the same colum family.
-- don't set defaultValueType in the columnFamily
-- associate for each column value element a function to set the type of the data like that :
-
-    <value>long(1)</value>    
-
-It allows to store different data value with different type into the same colum family. If you don't specify a function into a column value, the default type BytesType will be used to store the value.
-
-Here is the list of available functions :
-
-* "bytes()"
-* "integer()"
-* "lexicaluuid()"
-* "long()"
-* "utf8()"
-* "timeuuid()"
-* uuid()"
