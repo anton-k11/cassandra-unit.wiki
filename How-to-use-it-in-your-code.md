@@ -12,7 +12,9 @@ This section explains how to use API. The dataSet creation is explained in this 
 One simple way is to use native Api : 
 
 ### Manage an embedded Cassandra server
-* To start an embedded Cassandra Server you just have to : 
+* To start an embedded Cassandra Server 
+
+You just have to : 
     
     EmbeddedCassandraServerHelper.startEmbeddedCassandra();
 
