@@ -16,6 +16,7 @@ It contains some documentation to help you using this tool :
      * [How to set column values with different types ](wiki/How-to-set-colum-values-with-different-types)
      * [How to use compositeType ](wiki/How-to-use-composite-type)
 * [Want to see the changelog?](wiki/changelog)
-* [What is missing for now](wiki/what-is-missing-for-now)
+* [What is missing for now?](wiki/what-is-missing-for-now)
+* [Mailing List?](wiki/mailing-list)
 
 ![cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)
