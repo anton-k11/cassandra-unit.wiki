@@ -8,17 +8,17 @@ A lot of elements are optionals and work with default value.
 Here is a description of theses elements :
 ##1. keyspace level :
 
-* name : the name of the keyspace to create
+* **name** : the name of the keyspace to create
 * strategy (optional) : the strategy of the keyspace to choose between 
     * "org.apache.cassandra.locator.LocalStrategy" (as default)
     * "org.apache.cassandra.locator.NetworkTopologyStrategy"
     * "org.apache.cassandra.locator.SimpleStrategy"
 * replicationFactor (optional) : the replication factor of the data in the keyspace. "1" as default.
-* columnFamily : a list of column family.
+* **columnFamily** : a list of column family.
 
 ##2. columnFamily level :
 
-* name : the name of the Column Family
+* **name** : the name of the Column Family
 * type (optional) : the type of the Column Family to choose between :
     * "STANDARD" (as default)
     * "SUPER"
@@ -62,8 +62,8 @@ Here is a description of theses elements :
 * row (optional) : a list of row
 
 ##3. colummMetadata level
-* name : the name of the column
-* validationClass : the validationClass of the column value to choose between :
+* **name** : the name of the column
+* **validationClass** : the validationClass of the column value to choose between :
     * "BytesType" (as default)
     * "IntegerType"
     * "LexicalUUIDType"
@@ -75,16 +75,16 @@ Here is a description of theses elements :
     * "KEYS"
 
 ##4. row level
-* key : the key value of the row
+* **key** : the key value of the row
 * column (optional) : a list of column
 * superColumn (optional) : a list of superColumn. Not taken into account if your Column Family type is "STANDARD".
 
 ##5. superColumn level
-* name : the name of the super column
+* **name** : the name of the super column
 * column (optional) : a list of column
 
 ##6. column level
-* name : the name of the column
+* **name** : the name of the column
 * value (optional): the value of the column. 
 
 If the "defaultColumnValueType" element is set at the column Family level, the value has to be a valid regarding to the type. If not set, the value has to be a valid hexByte because the default type is "BytesType".
