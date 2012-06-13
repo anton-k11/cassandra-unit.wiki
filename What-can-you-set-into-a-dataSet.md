@@ -55,6 +55,14 @@ Here is a description of theses elements :
     * "UTF8Type"
     * "UUIDType"
     * "CounterColumnType" (to define the column family as a counter column family) _Since the version 0.8.0.4_
+* comment (optional) : A Comment _Since the version 1.1.0.1_
+* compactionStrategy (optional) : The compaction strategy for the column family. Exemple : "LeveledCompactionStrategy" _Since the version 1.1.0.1_
+* comptactionStrategyOptions (optional) : The comptaction strategy option for the colum family. It's a list of name/value element. Example : name : sstable_size_in_mb / value : 10. _Since the version 1.1.0.1_
+* gcGraceSeconds (optional) : The gc grace in seconds for the column family _Since the version 1.1.0.1_
+* maxCompactionThreshold (optional) : The maximum compaction threshold for the column family _Since the version 1.1.0.1_
+* minCompactionThreshold (optional) : The minimum compaction threshold for the column family _Since the version 1.1.0.1_
+* readRepairChance (optional) : The percentage of read repair chance for the column family. example : 0,1 _Since the version 1.1.0.1_
+* replicationOnWrite (optional) : boolean to set the replication on write. exemple : false _Since the version 1.1.0.1_
 
 (If you want to set different yype into column value, ou can use "Function for value" which is explained below.)
 
@@ -73,6 +81,7 @@ Here is a description of theses elements :
     * "UUIDType"
 * indexType (optional) : define if the column is indexed. Possible value are :
     * "KEYS"
+* indexName (optional) : define the name of the index _Since the version 1.1.0.1_
 
 ##4. row level
 * **key** : the key value of the row
