@@ -13,9 +13,19 @@ Here is a skeleton of a Yaml DataSet :
       type: 
       keyType: 
       comparatorType: 
-      defaultColumnValueType: 
+      defaultColumnValueType:
+      comment: 
+      compactionStrategy: 
+      compactionStrategyOptions:
+      - name: 
+        value: 
+      gcGraceSeconds: 
+      maxCompactionThreshold : 
+      minCompactionThreshold : 
+      readRepairChance : 
+      replicationOnWrite :  
       - columnsMetadata :
-        - {name: , validationClass: , indexType: }
+        - {name: , validationClass: , indexType: , indexName: }
         - ...
       rows:
       - key: 
