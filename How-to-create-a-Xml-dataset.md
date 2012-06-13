@@ -25,6 +25,7 @@ Here is a skeleton of a DataSet :
 						<name></name>
 						<value></value>
 					</compactionStrategyOption>
+					...
 				</compactionStrategyOptions>
 				<gcGraceSeconds></gcGraceSeconds>
 				<maxCompactionThreshold></maxCompactionThreshold>
