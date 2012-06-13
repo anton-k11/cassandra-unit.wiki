@@ -16,17 +16,17 @@ Here is a skeleton of a JSon DataSet :
 	        "comparatorType" : "",
 	        "subComparatorType" : "",
 	        "defaultColumnValueType" : "",
-	        "comment" : "amazing comment",
-	        "compactionStrategy" : "LeveledCompactionStrategy",
+	        "comment" : "",
+	        "compactionStrategy" : "",
 	        "compactionStrategyOptions" : [{
-	            "name" : "sstable_size_in_mb",
-	            "value": "10"
+	            "name" : "",
+	            "value": ""
 	        }],
-	        "gcGraceSeconds" : "9999",
-	        "maxCompactionThreshold" : "31",
-	        "minCompactionThreshold" : "3",
-	        "readRepairChance" : "0.1",
-	        "replicationOnWrite" : "false",
+	        "gcGraceSeconds" : "",
+	        "maxCompactionThreshold" : "",
+	        "minCompactionThreshold" : "",
+	        "readRepairChance" : "",
+	        "replicationOnWrite" : "",
 	        "columnsMetadata" : [{
 	            "name" : "",
 	            "validationClass : "",
