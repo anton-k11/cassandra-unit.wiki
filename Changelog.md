@@ -1,3 +1,11 @@
+##1.1.0.1
+- supporting setting more column family option in dataset (issue #9)
+- allow to se index name into column metadata on a column family (issue#10)
+- change port of embedded cassandra instance to avoid conflict with a local instance of cassandra (issue #13)
+- allow to specify tmp directory when starting embedded cassandra (issue #17)
+- update dependency of hector to the 1.1-0 (issue #18)
+- update dependency of cassandra-all to 1.1.1 (issue #18)
+
 ##1.0.3.1
 - adding CompositeType capacity on key and column name! [more...](How-to-use-composite-type)
 - adding EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yamlFile) (issue #8) [more...](How-to-use-it-in-your-code)
