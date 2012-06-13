@@ -18,10 +18,24 @@ Here is a skeleton of a DataSet :
 				<keyType></keyType>
 				<comparatorType></comparatorType>
 				<defaultColumnValueType></defaultColumnValueType>
+				<comment></comment>
+				<compactionStrategy></compactionStrategy>
+				<compactionStrategyOptions>
+					<compactionStrategyOption>
+						<name></name>
+						<value></value>
+					</compactionStrategyOption>
+				</compactionStrategyOptions>
+				<gcGraceSeconds></gcGraceSeconds>
+				<maxCompactionThreshold></maxCompactionThreshold>
+				<minCompactionThreshold></minCompactionThreshold>
+				<readRepairChance></readRepairChance>
+				<replicationOnWrite></replicationOnWrite>
 				<columnMetada>
 					<name></name>
 					<validationClass></validationClass>
 					<indexType></indexType>
+					<indexName></indexName>
 				</columnMetada>
 				...
 				<row>
