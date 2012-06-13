@@ -30,7 +30,8 @@ Here is a skeleton of a JSon DataSet :
 	        "columnsMetadata" : [{
 	            "name" : "",
 	            "validationClass : "",
-	            "indexType"
+	            "indexType" : "",
+	            "indexName" : ""
 	        },
 	        ...
 	        ]
