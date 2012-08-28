@@ -106,7 +106,7 @@ You can see an example here :
 
     public class AutomaticallyStartAndLoadExtendedDataSetTest {
 	    @Rule
-	    CassandraUnit cassandraUnit = new CassandraUnit(new ClassPathXmlDataSet("extendedDataSet.xml"));
+	    public CassandraUnit cassandraUnit = new CassandraUnit(new ClassPathXmlDataSet("extendedDataSet.xml"));
 
 	    @Test
 	    public void shouldHaveLoadAnExtendDataSet() throws Exception {
