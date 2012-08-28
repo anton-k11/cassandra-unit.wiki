@@ -102,6 +102,7 @@ You can see an example here :
     import org.cassandraunit.CassandraUnit;
     import org.cassandraunit.dataset.xml.ClassPathXmlDataSet;
     import org.junit.Test;
+    import org.junit.Rule;
 
     public class AutomaticallyStartAndLoadExtendedDataSetTest {
 	    @Rule
