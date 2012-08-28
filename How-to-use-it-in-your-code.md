@@ -6,7 +6,7 @@ There is two main features :
 
 You can use both features separately or together.
 
-This section explains how to use API. The dataSet creation is explained in this section : [How to create a DataSet?](wiki/How-to-create-a-dataset)
+This section explains how to use API. The dataSet creation is explained in this section : [How to create a DataSet?](How-to-create-a-dataset)
 
 ##1. Native Approach
 One simple way is to use native Api : 
@@ -117,4 +117,3 @@ You can see an example here :
 	    }
 
     }
-
