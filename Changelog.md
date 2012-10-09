@@ -1,3 +1,17 @@
+##1.1.1.1
+- allow to set your own cassandra.yaml when using @Rule (issue #12)
+- only set log4j if configuration missing (issue #15)
+- run alternate configuration with the @Rule (issue #20)
+- support all cassandra data type which was not yet supported : AsciiType, BooleanType, DateType, DoubleType, DoubleType, FloatType (issue #23)
+- ability to either pass in yaml contents or pass a filesystem file to use as the yaml file (issue #24)
+- allow to not set column value (issue #28)
+- allow to set a timestamp to a column (issue #30)
+- jaxb consistent class generation on java6 et java7 with Boolean (issue #36)
+- update dependency of cassandra-all to 1.1.1 (issue #37) 
+- update dependency of hector to the 1.1-0 (issue #38)
+- Deprecating stopEmbeddedCassandra() because it doesn't work well... (issue #39) 
+
+
 ##1.1.0.1
 - supporting setting more column family option in dataset (issue #9)
 - allow to se index name into column metadata on a column family (issue#10)
