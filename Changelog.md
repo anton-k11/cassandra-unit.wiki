@@ -1,3 +1,9 @@
+##1.1.1.2
+- allow to define column metadata name with all existing type (issue #22)
+- fixing a bug with null column value (issue #41)
+- fixing function for value which are not be interpreted if column meta data is defined (issue #42)
+- allow to use parenthesis inside function (issue #43)
+
 ##1.1.1.1
 - allow to set your own cassandra.yaml when using @Rule (issue #12)
 - only set log4j if configuration missing (issue #15)
@@ -10,7 +16,6 @@
 - update dependency of cassandra-all to 1.1.1 (issue #37) 
 - update dependency of hector to the 1.1-0 (issue #38)
 - Deprecating stopEmbeddedCassandra() because it doesn't work well... (issue #39) 
-
 
 ##1.1.0.1
 - supporting setting more column family option in dataset (issue #9)
