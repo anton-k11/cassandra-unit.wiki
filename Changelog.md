@@ -1,3 +1,8 @@
+##1.1.1.3
+- Abstract cassandra test case should support configuration file name (issue #52)
+- ComparatorTypes now accepts 'reversed' qualifiers (#53)
+- Binary data can now be formatted as Base64 encoded strings in data-set files (issue #54)
+
 ##1.1.1.2
 - allow to define column metadata name with all existing type (issue #22)
 - fixing a bug with null column value (issue #41)
