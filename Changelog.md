@@ -1,3 +1,6 @@
+##1.1.2.1
+- cassandra 1.2 and Hector 1.1-2 support
+
 ##1.1.1.3
 - Abstract cassandra test case should support configuration file name (issue #52)
 - ComparatorTypes now accepts 'reversed' qualifiers (#53)
