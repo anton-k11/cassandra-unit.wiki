@@ -1,3 +1,8 @@
+##1.2.0.1
+- integration of the cassandra-java-driver (for the CQL3 integration)
+- CQL3 dataset support (issues #62, #63, #64)
+- spring module for cassandra-unit (issue #61)
+
 ##1.1.2.1
 - cassandra 1.2 and Hector 1.1-2 support
 
