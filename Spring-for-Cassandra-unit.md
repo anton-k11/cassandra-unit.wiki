@@ -1,1 +1,114 @@
-Coming soon...
+## Overview
+
+The [Spring TestContext Framework](http://static.springsource.org/spring/docs/3.2.1.RELEASE/spring-framework-reference/html/testing.html) provides annotation-driven unit and integration testing support.
+
+*cassandra-unit-spring* provides a way to use Cassandra Unit with Spring TestContext Framework.
+
+
+## Annotations
+
+The magic is in [CassandraUnitTestExecutionListener](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraUnitTestExecutionListener.java) class which implments [TestExecutionListener](http://static.springsource.org/spring/docs/3.2.x/javadoc-api/org/springframework/test/context/TestExecutionListener.html). This listener find CassandraUnit annotations:
+* [@EmbeddedCassandra](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/EmbeddedCassandra.java): annotation to start an embedded Cassandra which *is mandatory*.
+* [@CassandraDataSet](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraDataSet.java): annotation to load CQL, JSON, YAML or XML dataset. It is *not mandatory*.
+
+If you use these annotations by default, you can replace them by a unique annotations [@CassandraUnit](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraUnit.java).
+
+## Configuration
+
+In your pom.xml, you have to add *cassandra-unit-spring* maven dependency.
+
+```
+  <dependency>
+    <groupId>org.cassandraunit</groupId>
+    <artifactId>cassandra-unit-spring</artifactId>
+    <version>1.2.0.1</version>
+  </dependency>
+```
+
+## Use cases
+
+It time to use *cassandra-unit-spring*.
+
+The following snippet use basic Spring configuration and [@CassandraUnit](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraUnit.java) which is the simplest configuration.
+
+```java
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration
+@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@CassandraUnit
+public class MyCassandraUnitTest {
+
+  @Test
+  public void xxx_xxx() {
+  }
+
+}
+
+```
+
+[CassandraUnitTestExecutionListener](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraUnitTestExecutionListener.java) find [@CassandraUnit](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraUnit.java) annotation and try to start an Embedded Cassandra with default configuration and load default dataset. We explain default configuration and dataset in the next snippet.
+
+This snippet directly use @CassandraDataSet and @EmbeddedCassandra.
+
+```java
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration
+@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@CassandraDataSet
+@EmbeddedCassandra
+public class MyCassandraUnitTest {
+  
+  @Test
+  public void xxx_xxx() {
+  }
+
+}
+```
+CassandraUnitTestExecutionListener find @EmbeddedCassandra and @EmbeddedCassandra annotations and try to start an Embedded Cassandra with default configuration and load default dataset.
+
+[@EmbeddedCassandra](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/EmbeddedCassandra.java) default configuration is:
+- configuration(): a cassandra configuration file which is [cu-cassandra.yaml](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit/src/main/resources/cu-cassandra.yaml) by default and provided by cassandra-unit
+- clusterName(): name of Cassandra cluster, "Test Cluster" by default
+- host(): host of Cassandra cluster; "127.0.0.1" by default
+- port(): port of Cassandra cluster; 9142 by default (CQL), use 9171 for Thrift (JSON, YAML or XML)
+
+[@CassandraDataSet](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/CassandraDataSet.java) default configuration is:
+- value(): a set of classpath file path; all files *must be* the same type
+- keyspace(): keyspace in which you want to load dataset; by default is "cassandra_unit_keyspace" and only needed CQL case
+- type(): type of dataset, cql by default. xml, json, yaml are also availables
+
+
+The following snippet show you how to customize Cassandra Unit Spring Annotations.
+```java
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration(value = { "classpath:/default-context.xml" })
+@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@CassandraDataSet(value = { "cql/dataset1.cql" }, keyspace = "mykeyspace")
+@EmbeddedCassandra(configuration = "cassandra.yaml", clusterName = "Test Cluster", host = "127.0.0.1", port = 9142)
+public class MyCassandraUnitTest {
+  
+  @Test
+  public void xxx_xxx() {
+  }
+
+}
+```
+
+The following snippet show you how annotations with YAML files.
+
+```java
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration(value = { "classpath:/default-context.xml" })
+@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@CassandraDataSet(value = { "yaml/dataset1.yaml",  "yaml/dataset2.yaml" }, keyspace = "mykeyspace", type = DataSetFileExtensionEnum.yaml)
+@EmbeddedCassandra(configuration = "cassandra.yaml", clusterName = "Test Cluster", host = "127.0.0.1", port = 9142)
+public class MyCassandraUnitTest {
+  
+  @Test
+  public void xxx_xxx() {
+  }
+
+}
+```
+
+Have fun with *cassandra-unit-spring* :)
