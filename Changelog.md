@@ -1,3 +1,7 @@
+##2.0.2.0
+- Support of cassandra 2.0.X (#70)
+- spring autowiring problem (#67)
+
 ##1.2.0.1
 - integration of the cassandra-java-driver (for the CQL3 integration)
 - CQL3 dataset support (issues #62, #63, #64)
