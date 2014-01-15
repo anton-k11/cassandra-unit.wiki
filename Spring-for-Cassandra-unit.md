@@ -64,7 +64,7 @@ public class MyCassandraUnitTest {
 
 }
 ```
-CassandraUnitTestExecutionListener find @EmbeddedCassandra and @EmbeddedCassandra annotations and try to start an Embedded Cassandra with default configuration and load default dataset.
+CassandraUnitTestExecutionListener find @CassandraDataSet and @EmbeddedCassandra annotations and try to start an Embedded Cassandra with default configuration and load default dataset.
 
 [@EmbeddedCassandra](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit-spring/src/main/java/org/cassandraunit/spring/EmbeddedCassandra.java) default configuration is:
 - configuration(): a cassandra configuration file which is [cu-cassandra.yaml](https://github.com/jsevellec/cassandra-unit/blob/master/cassandra-unit/src/main/resources/cu-cassandra.yaml) by default and provided by cassandra-unit
