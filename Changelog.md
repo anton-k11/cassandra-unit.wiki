@@ -1,3 +1,9 @@
+##2.0.2.1
+- thread adjustment (#72)
+- upgrade to cassandra 2.0.5 and cassandra java driver 2.0.1 (#78)
+- license clarification (#76)
+- netty dependency adjustment (#72)
+
 ##2.0.2.0
 - Support of cassandra 2.0.X (#70)
 - spring autowiring problem (#67)
