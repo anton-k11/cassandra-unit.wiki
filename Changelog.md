@@ -1,3 +1,8 @@
+##2.0.2.2
+- Upgrades Cassandra to 2.1 (#92)
+- Make startup timeout configurable (#89)
+- fix : CQL Loader handle lines with blanks after semicolon (#87)
+
 ##2.0.2.1
 - thread adjustment (#72)
 - upgrade to cassandra 2.0.5 and cassandra java driver 2.0.1 (#78)
