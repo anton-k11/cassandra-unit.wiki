@@ -1,3 +1,12 @@
+##2.1.3.1
+- Multi file datasets (#95)
+- Fail when Cassandra daemon timeout (#99)
+- new dependency injection listener : CassandraUnitDependencyInjectionIntegrationTestExecutionListener (#100)
+- EmbeddedCassandraServerHelper was not using the tmpdir (#113)
+- Make startup timeout configurable using the junit rule (#115)
+- Handle comments in CQL file (#116)
+- upgrade to cassandra 2.1.3 and cassandra java driver 2.1.4 (#117)
+
 ##2.0.2.2
 - Upgrades Cassandra to 2.1 (#92)
 - Make startup timeout configurable (#89)
