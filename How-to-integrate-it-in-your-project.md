@@ -6,7 +6,7 @@ So you can just edit your pom.xml and add this test dependency:
 		<dependency>
 			<groupId>org.cassandraunit</groupId>
 			<artifactId>cassandra-unit</artifactId>
-			<version>1.1.1.2</version>
+			<version>2.0.2.1</version>
 			<scope>test</scope>
 		</dependency>
 
