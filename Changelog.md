@@ -8,6 +8,8 @@
 - CassandraUnitDependencyInjectionIntegrationTestExecutionListener (#100)
 - Fail when Cassandra daemon timesout (#99)
 - Multi file datasets (#95)
+- pom cleanup and new shaded subproject (#120)
+- Optional random ports for Embedded Cassandra (#119)
 
 ##2.1.3.1
 - Multi file datasets (#95)
