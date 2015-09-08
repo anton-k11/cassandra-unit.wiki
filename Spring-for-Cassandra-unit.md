@@ -56,7 +56,10 @@ This snippet directly use @CassandraDataSet and @EmbeddedCassandra.
 ```java
 @RunWith(SpringJUnit4ClassRunner.class)
 @ContextConfiguration
-@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@TestExecutionListeners(
+  listeners = CassandraUnitTestExecutionListener.class,
+  mergeMode = MERGE_WITH_DEFAULTS
+)
 @CassandraDataSet
 @EmbeddedCassandra
 public class MyCassandraUnitTest {
@@ -85,7 +88,10 @@ The following snippet show you how to customize Cassandra Unit Spring Annotation
 ```java
 @RunWith(SpringJUnit4ClassRunner.class)
 @ContextConfiguration(value = { "classpath:/default-context.xml" })
-@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@TestExecutionListeners(
+  listeners = CassandraUnitTestExecutionListener.class,
+  mergeMode = MERGE_WITH_DEFAULTS
+)
 @CassandraDataSet(value = { "cql/dataset1.cql" }, keyspace = "mykeyspace")
 @EmbeddedCassandra(configuration = "cassandra.yaml", clusterName = "Test Cluster", host = "127.0.0.1", port = 9142)
 public class MyCassandraUnitTest {
@@ -102,7 +108,10 @@ The following snippet show you how annotations with YAML files.
 ```java
 @RunWith(SpringJUnit4ClassRunner.class)
 @ContextConfiguration(value = { "classpath:/default-context.xml" })
-@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@TestExecutionListeners(
+  listeners = CassandraUnitTestExecutionListener.class,
+  mergeMode = MERGE_WITH_DEFAULTS
+)
 @CassandraDataSet(value = { "yaml/dataset1.yaml",  "yaml/dataset2.yaml" }, keyspace = "mykeyspace", type = DataSetFileExtensionEnum.yaml)
 @EmbeddedCassandra(configuration = "cassandra.yaml", clusterName = "Test Cluster", host = "127.0.0.1", port = 9142)
 public class MyCassandraUnitTest {
