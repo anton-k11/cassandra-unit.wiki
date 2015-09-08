@@ -34,7 +34,10 @@ The following snippet use basic Spring configuration and [@CassandraUnit](https:
 ```java
 @RunWith(SpringJUnit4ClassRunner.class)
 @ContextConfiguration
-@TestExecutionListeners({ CassandraUnitTestExecutionListener.class })
+@TestExecutionListeners(
+  listeners = CassandraUnitTestExecutionListener.class,
+  mergeMode = MERGE_WITH_DEFAULTS
+)
 @CassandraUnit
 public class MyCassandraUnitTest {
 
