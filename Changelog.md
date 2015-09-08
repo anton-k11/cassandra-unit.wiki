@@ -1,3 +1,14 @@
+##2.1.9.2
+- update to cassandra 2.1.9 (#117, #141)
+- Fixing race condition on Cassandra startup (#132)
+- Adding support for configuring Cassandra startup timeout in @EmbeddedCassandra (127)
+- Handle comments in CQL file (#116) 
+- Make startup timeout configurable using the junit rule (#115)
+- startEmbeddedCassandra bug fix (#113)
+- CassandraUnitDependencyInjectionIntegrationTestExecutionListener (#100)
+- Fail when Cassandra daemon timesout (#99)
+- Multi file datasets (#95)
+
 ##2.1.3.1
 - Multi file datasets (#95)
 - Fail when Cassandra daemon timeout (#99)
