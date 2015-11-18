@@ -21,9 +21,13 @@ You just have to :
 If this method has been already called, nothing will happen, Cassandra still be started.
 By default, the embedded Cassandra server starts on 127.0.0.1, ports 9171 (Thrift) and 9142 (Native).
 
-It's also possible to start the embedded Cassandra server with your own cassandra yam configuration file (to set another port for example), you can use give your cassandra file. This file has to be in your classpath (_since the 1.0.3.1_) :
+If you want to start Cassandra server on a random available port, you can use a provided alternative cassandra yaml configuration file:
+
+    EmbeddedCassandraServerHelper.startEmbeddedCassandra(EmbeddedCassandraServerHelper.CASSANDRA_RNDPORT_YML_FILE);
+
+It's also possible to start the embedded Cassandra server with your own cassandra yaml configuration file (to set another port for example), you can use give your cassandra file. This file has to be in your classpath (_since the 1.0.3.1_) :
     
-    EmbeddedCassandraServerHelper.startEmbeddedCassandra(string yourCassandraYamlFile);
+    EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yourCassandraYamlFile);
 
 When you start an embedded cassandra server, it create a new empty instance.
 
