@@ -1,7 +1,13 @@
+##2.2.2.1
+- Added readTimeoutMillis to overloaded constructors of CassandraCQLUnit(#157) 
+- update to cassandra 2.2.2 and java driver 2.1.8 (#145, #139)
+- removing the separated shaded cassandra-unit artifact and use classifier instead
+- update pom.xml to fit with the sonatype release process
+
 ##2.1.9.2
 - update to cassandra 2.1.9 (#117, #141)
 - Fixing race condition on Cassandra startup (#132)
-- Adding support for configuring Cassandra startup timeout in @EmbeddedCassandra (127)
+- Adding support for configuring Cassandra startup timeout in @EmbeddedCassandra (#127)
 - Handle comments in CQL file (#116) 
 - Make startup timeout configurable using the junit rule (#115)
 - startEmbeddedCassandra bug fix (#113)
