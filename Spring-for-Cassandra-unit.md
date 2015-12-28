@@ -21,7 +21,7 @@ In your pom.xml, you have to add the *cassandra-unit-spring* maven dependency.
   <dependency>
     <groupId>org.cassandraunit</groupId>
     <artifactId>cassandra-unit-spring</artifactId>
-    <version>2.0.2.0</version>
+    <version>2.2.2.1</version>
   </dependency>
 ```
 Older versions: 1.2.0.1
