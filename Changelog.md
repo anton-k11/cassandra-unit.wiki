@@ -1,3 +1,8 @@
+##3.0.0.1
+- escaping of double single and double quotes(#171) 
+- support of Cassandra 3 (#168)
+- Avoid netty version conflicts (#162)
+
 ##2.2.2.1
 - Added readTimeoutMillis to overloaded constructors of CassandraCQLUnit(#157) 
 - update to cassandra 2.2.2 and java driver 2.1.8 (#145, #139)
