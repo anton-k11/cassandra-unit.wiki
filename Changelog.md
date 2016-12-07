@@ -1,3 +1,11 @@
+##3.1.1.0
+-  Create a single jvm wide cluster and session object (#196)
+- Upgrade to Cassandra 3.9 and Datastax driver 3.1.1 (#194, #182)
+- Add function to truncate data in one keyspace. (#188)
+- Add hints_directory to random port config (#183)
+- Using DROP KEYSPACE IF EXISTS syntax, instead of querying system_schema (#177)
+- removed unused imports (#172)
+
 ##3.0.0.1
 - escaping of double single and double quotes(#171) 
 - support of Cassandra 3 (#168)
