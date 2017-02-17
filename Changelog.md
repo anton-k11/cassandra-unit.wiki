@@ -1,3 +1,11 @@
+##3.1.3.2
+- dedicated shaded project (to avoid transitive dependency issue) (#201)
+- Speed Issues When Using Driver 2.1.6+ (#164)
+- Hector removal (#203)
+- adding missing cdc_raw_directory in cu-cassandra-rndport.yaml (#186)
+- keyspace Creation without Deletion error (#206)
+- 
+
 ##3.1.1.0
 -  Create a single jvm wide cluster and session object (#196)
 - Upgrade to Cassandra 3.9 and Datastax driver 3.1.1 (#194, #182)
