@@ -4,7 +4,6 @@
 - Hector removal (#203)
 - adding missing cdc_raw_directory in cu-cassandra-rndport.yaml (#186)
 - keyspace Creation without Deletion error (#206)
-- 
 
 ##3.1.1.0
 -  Create a single jvm wide cluster and session object (#196)
