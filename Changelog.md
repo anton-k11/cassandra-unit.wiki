@@ -1,3 +1,14 @@
+##3.3.0.1
+- update to cassandra 3.11 and java river 3.3.0 (#246)
+- Add the possibility to load multiple schemas from CLI (#242)
+- Migrate to Java 8 (#241)
+- Updating Dependencies (#239)
+- New feature that starts cassandra from CLI (#238)
+- Update Guava and Cassandra driver version (#234)
+- prevent startup-timeout by setting cassandra.unsafesystem (#230)
+- Added link to Apache Cassanda site (#226)
+- Use full qualified table name for truncate (#204)
+
 ##3.1.3.2
 - dedicated shaded project (to avoid transitive dependency issue) (#201)
 - Speed Issues When Using Driver 2.1.6+ (#164)
