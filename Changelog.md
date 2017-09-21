@@ -1,5 +1,5 @@
 ##3.3.0.1
-- update to cassandra 3.11 and java river 3.3.0 (#246)
+- update to cassandra 3.11 and java driver 3.3.0 (#246)
 - Add the possibility to load multiple schemas from CLI (#242)
 - Migrate to Java 8 (#241)
 - Updating Dependencies (#239)
