@@ -1,3 +1,6 @@
+##3.3.0.2
+- revert a commit which introduce a failure during the connection to the embedded cassandra (#247)
+
 ##3.3.0.1
 - update to cassandra 3.11 and java driver 3.3.0 (#246)
 - Add the possibility to load multiple schemas from CLI (#242)
