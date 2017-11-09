@@ -8,7 +8,7 @@ You can use both features separately or together.
 
 This section explains how to use API. The dataSet creation is explained in this section : [How to create a DataSet?](How-to-create-a-dataset)
 
-##1. Native Approach
+## 1. Native Approach
 One simple way is to use native Api : 
 
 ### Manage an embedded Cassandra server
