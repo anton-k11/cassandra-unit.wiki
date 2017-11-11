@@ -52,7 +52,7 @@ To load data into a started Cassandra server (embedded or not) :
     DataLoader dataLoader = new DataLoader("TestCluster", "localhost:9171");
     dataLoader.load(new ClassPathXmlDataSet("simpleDataSet.xml"));
 
-##2. Using AbstractCassandraUnit4TestCase
+## 2. Using AbstractCassandraUnit4TestCase
 CassandraUnit provides an Abstract JUnit Test Case to extend to simplify the use of Cassandra for extends test classes.
 
 You have to :
@@ -91,7 +91,7 @@ You can see an example here :
 
     }
 
-##3. Using Junit4 @Rule
+## 3. Using Junit4 @Rule
 It's possible to use CassandraUnit without enforcing the use of AbstractCassandraUnit4TestCase by using @Rule
 You have to declare a CassandraUnit attribute in your test with the @Rule annotation
 
