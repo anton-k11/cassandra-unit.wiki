@@ -6,7 +6,7 @@ you can see skeleton of dataset here :
 
 A lot of elements are optionals and work with default value.
 Here is a description of theses elements :
-##1. keyspace level :
+## 1. keyspace level :
 
 * **name** : the name of the keyspace to create
 * strategy (optional) : the strategy of the keyspace to choose between 
@@ -16,7 +16,7 @@ Here is a description of theses elements :
 * replicationFactor (optional) : the replication factor of the data in the keyspace. "1" as default.
 * **columnFamily** : a list of column family.
 
-##2. columnFamily level :
+## 2. columnFamily level :
 
 * **name** : the name of the Column Family
 * type (optional) : the type of the Column Family to choose between :
@@ -69,7 +69,7 @@ Here is a description of theses elements :
 * columnMetadata (optional) : a list of column metadata _Since the version 1.0.1.2_
 * row (optional) : a list of row
 
-##3. colummMetadata level
+## 3. colummMetadata level
 * **name** : the name of the column
 * **validationClass** : the validationClass of the column value to choose between :
     * "BytesType" (as default)
@@ -83,16 +83,16 @@ Here is a description of theses elements :
     * "KEYS"
 * indexName (optional) : define the name of the index _Since the version 1.1.0.1_
 
-##4. row level
+## 4. row level
 * **key** : the key value of the row
 * column (optional) : a list of column
 * superColumn (optional) : a list of superColumn. Not taken into account if your Column Family type is "STANDARD".
 
-##5. superColumn level
+## 5. superColumn level
 * **name** : the name of the super column
 * column (optional) : a list of column
 
-##6. column level
+## 6. column level
 * **name** : the name of the column
 * value (optional): the value of the column. 
 
