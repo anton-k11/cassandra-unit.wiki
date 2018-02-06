@@ -6,7 +6,7 @@ With CassanraUnit,  you can use CompositeType in 2 places :
 * row key
 * column name
 
-###1. Declare the composite type
+### 1. Declare the composite type
 
 you have to set the composite Type in the "keyType" (for row key) or comparatorType (for columnname) element of your columnFamily :
 
@@ -24,7 +24,7 @@ Available type are :
   * "UTF8Type"
   * "UUIDType"
 
-###2. set your  data 
+### 2. set your  data 
 
 You have to set your data in to "key" (for row key) or "name" (for column name) like that :
 
