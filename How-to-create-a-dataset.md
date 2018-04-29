@@ -1,4 +1,4 @@
-A dataSet is, as his name says, a Set of data containing 2 types of information :
+A dataSet is, as name says, a Set of data containing 2 types of information :
 
 * A keyspace structure (to define column family)
 * A keyspace data (to load data into columnFamily)
