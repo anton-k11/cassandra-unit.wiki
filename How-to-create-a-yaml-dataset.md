@@ -42,7 +42,7 @@ Here is a skeleton of a Yaml DataSet :
       - ...
     - ...
         
-In this skeleton you can see all the thing you can specify in a Json DataSet.
+In this skeleton you can see all the thing you can specify in a Yaml DataSet.
 A lot of elements are optionals and work with default value.
 Here is a description of theses elements  :
 [What can you set into a dataSet?] (What-can-you-set-into-a-dataSet)
