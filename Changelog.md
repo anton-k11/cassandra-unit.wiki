@@ -1,3 +1,13 @@
+## 3.5.0.0
+- Disable JMX reporting for datastax client (#268)
+- Fixed bug in computing pathname of copied .yaml file (#263)
+- Add function: Set tmpdir using EmbeddedCassandra annotation (#258)
+- Added function to set tmp directory from CassandraUnitCommandLineStar (260)
+- Optimize class imports (#259)
+- Update FileCQLDataSet.java (#271)
+- Lazy initialization (#270)
+- update to latest version of cassandra-all (3.11.2) and cassandra-java-driver (3.5.0) (#272)
+
 ## 3.3.0.2
 - revert a commit which introduce a failure during the connection to the embedded cassandra (#247)
 
