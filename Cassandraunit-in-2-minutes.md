@@ -1,4 +1,4 @@
-There is an example projet you can use to start/show CassandraUnit in Action :
+There is an example project you can use to start/show CassandraUnit in Action :
 
 * first clone the cassandra-unit-examples repository available here : [cassandra-unit-examples](https://github.com/jsevellec/cassandra-unit-examples/)
 * run mvn test
