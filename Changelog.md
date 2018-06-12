@@ -1,3 +1,6 @@
+## 3.5.0.1
+- Added withoutJMXReporting to EmbeddedCassandraServerHelper (#274)
+
 ## 3.5.0.0
 - Disable JMX reporting for datastax client (#268)
 - Fixed bug in computing pathname of copied .yaml file (#263)
