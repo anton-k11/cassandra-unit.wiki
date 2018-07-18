@@ -1,8 +1,7 @@
-Here you can find the Xml Schema Definition for the Xml DataSet : [dataSet.xsd](https://raw.github.com/jsevellec/cassandra-unit/cassandra-unit-0.8.0.2.1/src/main/xsd/dataset.xsd)
-This XSD can help you to create a valid Xml DataSet. CassandraUnit validate your DataSet with this XSD before getting data into it.
+Here you can find the XML Schema Definition for the XML DataSet : [dataset.xsd](https://raw.github.com/jsevellec/cassandra-unit/cassandra-unit-0.8.0.2.1/src/main/xsd/dataset.xsd)
+This XSD can help you to create a valid XML DataSet. CassandraUnit validates your DataSet with this XSD before loading data.
 
-A description of all elements you can set is available here :
-[What can you set into a dataSet?] (What-can-you-set-into-a-dataSet)
+A description of all elements you can set is available here: [What can you set into a DataSet?](What-can-you-set-into-a-dataSet)
 
 Here is a skeleton of a DataSet :
 
@@ -64,12 +63,11 @@ Here is a skeleton of a DataSet :
 		</columnFamilies>
 	</keyspace>
 
-In this skeleton you can see all the thing you can specify in a Json DataSet.
-A lot of elements are optionals and work with default value.
-Here is a description of theses elements  :
-[What can you set into a dataSet?] (What-can-you-set-into-a-dataSet)
+In this skeleton, you can see all the things you can specify in an XML DataSet.
+A lot of elements are optional and work with default values.
+Here is a description of these elements: [What can you set into a dataSet?](What-can-you-set-into-a-dataSet)
 
-Here is an example of a simple xml dataSet : 
+Here is an example of a simple XML DataSet : 
 
 	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 	<keyspace xmlns="http://xml.dataset.cassandraunit.org">
@@ -135,7 +133,7 @@ Here is an example of a simple xml dataSet :
 		</columnFamilies>
 	</keyspace>
 
-And here a more complex example : 
+And here is a more complex example:
 
 	<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 	<keyspace xmlns="http://xml.dataset.cassandraunit.org">
