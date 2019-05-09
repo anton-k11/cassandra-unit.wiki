@@ -1,3 +1,7 @@
+## 3.7.1.0
+- update to latest version of cassandra-all (3.11.4) and cassandra-java-driver (3.7.1) (#292)
+- Remove dependency on FileUtils (#291)
+
 ## 3.5.0.1
 - Added withoutJMXReporting to EmbeddedCassandraServerHelper (#274)
 
