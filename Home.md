@@ -19,5 +19,3 @@ It contains some documentation to help you using this tool :
 * [Want to see the changelog?](wiki/changelog)
 * [What is missing for now?](wiki/what-is-missing-for-now)
 * [Mailing List](wiki/mailing-list)
-
-![cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)
