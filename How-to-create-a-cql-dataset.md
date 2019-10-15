@@ -1,10 +1,6 @@
-_Since the version 1.2.0.1_
-
 Cassandra-unit support CQL3 script as input dataset to load data.
 
-Here is a full description of the CQL3 language : http://www.datastax.com/docs/1.1/references/cql/index
-
-Internally, to be able to run CQL Script against cassandra-instance (embedded or not), we are using the new cassandra-java-driver.
+Internally, to be able to run CQL Script against cassandra-instance (embedded or not), we are using the datastax cassandra java driver.
 
 cassandra-unit CQL dataset support :
 * Multi statements per dataSet 
