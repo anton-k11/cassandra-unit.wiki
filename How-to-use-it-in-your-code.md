@@ -16,35 +16,45 @@ One simple way is to use native Api :
 
 You just have to : 
 
-`EmbeddedCassandraServerHelper.startEmbeddedCassandra();`    
+```java
+EmbeddedCassandraServerHelper.startEmbeddedCassandra();
+```
 
 If this method has been already called, nothing will happen, Cassandra still be started.
 By default, the embedded Cassandra server starts on 127.0.0.1, ports 9171 (Thrift) and 9142 (Native).
 
-If you want to start Cassandra server on a random available port, you can use a provided alternative cassandra yaml configuration file:
+If you want to start Cassandra server on a random available port, you can use a provided alternative Cassandra yaml configuration file:
 
-    EmbeddedCassandraServerHelper.startEmbeddedCassandra(EmbeddedCassandraServerHelper.CASSANDRA_RNDPORT_YML_FILE);
+```java
+EmbeddedCassandraServerHelper.startEmbeddedCassandra(EmbeddedCassandraServerHelper.CASSANDRA_RNDPORT_YML_FILE);
+```
 
-It's also possible to start the embedded Cassandra server with your own cassandra yaml configuration file (to set another port for example), you can use give your cassandra file. This file has to be in your classpath (_since the 1.0.3.1_) :
-    
-    EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yourCassandraYamlFile);
+It's also possible to start the embedded Cassandra server with your own Cassandra yaml configuration file (to set another port for example), you can use give your Cassandra file. This file has to be in your classpath :
 
-When you start an embedded cassandra server, it create a new empty instance.
+```java
+EmbeddedCassandraServerHelper.startEmbeddedCassandra(String yourCassandraYamlFile);
+```
+
+When you start an embedded Cassandra server, it create a new empty instance.
 
 * Clean an embedded Cassandra Server :
 
 To clean an embedded Cassandra Server which is already started you just have to (cleaning consist in dropping all existing keyspace except "system") :
     
-    EmbeddedCassandraServerHelper.cleanEmbeddedCassandra();
+```java
+EmbeddedCassandraServerHelper.cleanEmbeddedCassandra();
+```
 
-At the moment there's no way to stop cassandra. Cassandra is started in the same JVM as your tests. It will be shutdown when the JVM used by your tests is shutdown
+At the moment there's no way to stop Cassandra. Cassandra is started in the same JVM as your tests. It will be shutdown when the JVM used by your tests is shutdown
 
-### Load data from a data set
+### Load data from a dataset
 
 To load data into a started Cassandra server (embedded or not) :
 
-    DataLoader dataLoader = new DataLoader("TestCluster", "localhost:9171");
-    dataLoader.load(new ClassPathCQLDataSet("simpleDataSet.cql"));
+```java
+DataLoader dataLoader = new DataLoader("TestCluster", "localhost:9171");
+dataLoader.load(new ClassPathCQLDataSet("simpleDataSet.cql"));
+```
 
 ## 2. Using AbstractCassandraUnit4TestCase
 CassandraUnit provides an Abstract JUnit Test Case to extend to simplify the use of Cassandra for extends test classes.
@@ -57,6 +67,7 @@ You have to :
 In your test case, by inheritance, you have access to `getSession()`. This method gives you a Datastax Cassandra java driver CqlSession
 You can see an example here : 
 
+```java
 package org.cassandraunit.test.cql;
 
 import com.datastax.oss.driver.api.core.cql.ResultSet;
@@ -77,11 +88,11 @@ public class CQLScriptLoadWithAbstractTestCaseTest extends AbstractCassandraUnit
 
     @Test
     public void should_have_started_and_execute_cql_script() throws Exception {
-        ResultSet result = this.getSession().execute("select * from mytable WHERE id='myKey01'");
+        ResultSet result = getSession().execute("select * from mytable WHERE id='myKey01'");
         assertThat(result.iterator().next().getString("value"), is("myValue01"));
     }
 }
-
+```
 
 ## 3. Using Junit4 @Rule
 It's possible to use CassandraUnit without enforcing the use of AbstractCassandraUnit4TestCase by using @Rule
@@ -89,7 +100,7 @@ You have to declare a CassandraUnit attribute in your test with the @Rule annota
 
 You can see an example here :
 
-``
+```java
 package org.cassandraunit.test.cql;
 
 import com.datastax.oss.driver.api.core.cql.ResultSet;
@@ -113,3 +124,4 @@ public class CQLScriptLoadWithJunitRuleTest {
         assertThat(result.iterator().next().getString("value"), is("myValue01"));
     }
 }
+```
