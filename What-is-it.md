@@ -16,4 +16,4 @@ CassandraUnit is born to help you building isolated Unit test in a TDD Style.
 ## Main features for now
 
 * Embed and start a Cassandra instance in your code if you want.
-* Load data from a defined dataset (xml).
+* Load data from a defined dataset (CQL).
