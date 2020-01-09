@@ -1,3 +1,11 @@
+## 4.3.1.0
+- update to latest version of cassandra-all (3.11.5) and cassandra-java-driver (4.3.1) (#305, #297, #289)
+- fix logging issue (#277, #267)
+- fix windows path issue (#303; #135)
+- cleanup the code base regarding old test dataset (#298)
+- Exclude test and cli dependencies from shaded jar deps (#254)
+
+
 ## 3.7.1.0
 - update to latest version of cassandra-all (3.11.4) and cassandra-java-driver (3.7.1) (#292)
 - Remove dependency on FileUtils (#291)
